@@ -5,7 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#641b27">
   <title>शुभविवाह | ओंकार & शिवानी</title>
-  <meta name="description" content="ओंकार आणि शिवानी यांच्या शुभविवाहाचे सस्नेह निमंत्रण.">
+  <meta name="description" content="ओंकार आणि शिवानी यांच्या शुभविवाहाचे सस्नेह निमंत्रण. शनिवार, ५ डिसेंबर २०२६ — कोल्हापूर.">
+
+  <!-- WhatsApp / Social Media Link Preview Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="शुभविवाह सोहळा | ओंकार ♥ शिवानी">
+  <meta property="og:description" content="शनिवार, ५ डिसेंबर २०२६ | स्थळ: शुभमंगल मल्टीपर्पज हॉल, कासारवाडी जोतीबा रोड, कोल्हापूर – ४१६१२२.">
+  <meta property="og:image" content="IMG_2107.JPG">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Marathi:ital@0;1&display=swap" rel="stylesheet">
@@ -46,7 +53,6 @@
       box-shadow: 0 25px 80px rgba(59, 16, 25, 0.25);
       border-radius: 4px;
     }
-    /* Double Royal Border */
     .invitation:before, .invitation:after {
       content: "";
       position: absolute;
@@ -60,7 +66,6 @@
       border-color: rgba(216,173,98,0.28);
     }
 
-    /* Hero Section */
     .hero {
       min-height: 760px;
       padding: 68px 34px 64px;
@@ -76,7 +81,6 @@
         radial-gradient(circle at 50% 35%, rgba(141, 41, 55, 0.45), transparent 65%),
         linear-gradient(180deg, #340c14 0%, #5e1723 55%, #461019 100%);
     }
-    /* Subtle Mandala Watermark Behind Hero */
     .hero-bg-mandala {
       position: absolute;
       width: 540px;
@@ -151,7 +155,6 @@
       margin: 14px 0;
     }
 
-    /* Couple Names with Shimmer */
     .couple-names {
       display: flex;
       flex-direction: column;
@@ -184,7 +187,6 @@
       50% { transform: scale(1.22); }
     }
 
-    /* Royal Couple Photo Frame */
     .couple-photo-wrap {
       margin: 10px auto 26px;
       position: relative;
@@ -245,7 +247,6 @@
       color: #fff3da;
     }
 
-    /* Falling Petals */
     .petal-layer {
       position: absolute;
       inset: 0;
@@ -281,7 +282,6 @@
       100% { transform: translate3d(-25px, 980px, 0) rotate(520deg); opacity: 0; }
     }
 
-    /* Content Sections */
     .section {
       padding: 58px 34px;
       text-align: center;
@@ -308,7 +308,6 @@
       color: #9b7041;
     }
 
-    /* Countdown */
     .countdown {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -337,7 +336,6 @@
       color: #8b6654;
     }
 
-    /* Event Card */
     .event-card {
       max-width: 600px;
       margin: 28px auto 0;
@@ -413,7 +411,6 @@
       color: var(--deep);
     }
 
-    /* Interactive Blessings Wall */
     .wish-box {
       max-width: 560px;
       margin: 22px auto 0;
@@ -457,7 +454,6 @@
       margin-bottom: 3px;
     }
 
-    /* Music Button */
     .music-control {
       position: fixed;
       right: 18px;
@@ -550,7 +546,6 @@
         <div class="hero-bg-mandala" aria-hidden="true"></div>
         <div class="petal-layer" aria-hidden="true"></div>
 
-        <!-- गणपती बाप्पा फोटो (तुमच्या फोल्डरमध्ये ganpati.jpg ठेवा) -->
         <img class="ganpati-photo" src="ganpati.jpg" alt="श्री गणेश" onerror="this.style.display='none'" />
 
         <div class="mandala" aria-hidden="true">ॐ</div>
@@ -564,12 +559,11 @@
           <span class="name">शिवानी</span>
         </div>
 
-        <!-- वधू-वरांचा फोटो (तुमच्या फोल्डरमध्ये या फोटोचे नाव IMG_2107.JPG.jpg किंवा couple.jpg असे ठेवा) -->
         <div class="couple-photo-wrap">
           <div class="couple-photo-inner">
-            <img class="couple-photo" src="omkarshivani.jpeg" alt="ओंकार आणि शिवानी" />
+            <img class="couple-photo" src="IMG_2107.JPG" alt="ओंकार आणि शिवानी" onerror="this.src='IMG_2107.JPG.jpg'" />
           </div>
-          <div class="photo-badge">✦ शुभविवाह ✦</div>
+          <div class="photo-badge">✦ शुभ परिणय ✦</div>
         </div>
 
         <p class="subtitle">
@@ -633,7 +627,7 @@
 
       <footer>
         आपली उपस्थिती हीच आमच्यासाठी आनंदाची पर्वणी!<br>
-        <strong>सस्नेह निमंत्रक — ओलेकर परिवार</strong><br>
+        <strong>सस्नेह निमंत्रक — वधू-वरांचे परिवार</strong><br>
         <small>WITH LOVE & BLESSINGS</small>
       </footer>
     </article>
@@ -662,7 +656,6 @@
     updateCountdown();
     setInterval(updateCountdown, 1000);
 
-    // Falling Petals
     const petalLayer = document.querySelector(".petal-layer");
     for (let i = 0; i < 24; i++) {
       const petal = document.createElement("span");
@@ -673,7 +666,6 @@
       petalLayer.appendChild(petal);
     }
 
-    // Music Toggle
     const weddingMusic = document.getElementById("weddingMusic");
     const musicToggle = document.getElementById("musicToggle");
     const musicLabel = document.getElementById("musicLabel");
@@ -693,15 +685,13 @@
       }
     });
 
-    // WhatsApp Share
-    const message = "ओंकार आणि शिवानी यांच्या शुभविवाहाचे सस्नेह निमंत्रण! शनिवार, ५ डिसेंबर २०२६. स्थळ: शुभमंगल मल्टीपर्पज हॉल, कासारवाडी जोतीबा रोड, कोल्हापूर – ४१६१२२.";
+    const message = "॥ श्री गणेशाय नमः ॥\nओंकार ♥ शिवानी यांच्या शुभविवाहाचे सस्नेह निमंत्रण!\nशनिवार, ५ डिसेंबर २०२६\nस्थळ: शुभमंगल मल्टीपर्पज हॉल, कासारवाडी जोतीबा रोड, कोल्हापूर – ४१६१२२.";
     document.getElementById("shareBtn").addEventListener("click", function(e) {
       e.preventDefault();
-      const url = "https://wa.me/?text=" + encodeURIComponent(message + " " + window.location.href);
+      const url = "https://wa.me/?text=" + encodeURIComponent(message + "\nनिमंत्रण पत्रिका: " + window.location.href);
       window.open(url, "_blank", "noopener");
     });
 
-    // Interactive Wishes (Saved locally in browser)
     const wishForm = document.getElementById("wishForm");
     const wishList = document.getElementById("wishList");
     const savedWishes = JSON.parse(localStorage.getItem("omkar_shivani_wishes") || "[]");
@@ -728,7 +718,6 @@
       wishForm.reset();
     });
 
-    // Scroll Reveal
     const observer = new IntersectionObserver(entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
